@@ -37,6 +37,7 @@ const styles = StyleSheet.create({
     alignItems: "center",
     padding: 24,
     justifyContent:"center",
+    backgroundColor: "#ffffffff",
   },
   main: {
     flex: 1,
