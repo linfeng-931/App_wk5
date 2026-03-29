@@ -5,6 +5,20 @@
       "expo-router"
     ],
     "name": "wk5",
-    "slug": "wk5"
+    "slug": "wk5",
+    "extra": {
+      "router": {},
+      "eas": {
+        "projectId": "1f22c445-82c7-4449-b62d-a107dacb164a"
+      }
+    },
+    "runtimeVersion": {
+      "policy": "appVersion"
+    },
+    "updates": {
+      "url": "https://u.expo.dev/1f22c445-82c7-4449-b62d-a107dacb164a"
+    },
+    "android": {},
+    "ios": {}
   }
 }
