@@ -23,3 +23,4 @@ Deploy on all platforms with Expo Application Services (EAS).
 
 - [Expo Router: Docs](https://docs.expo.dev/router/introduction/)
 # App_wk5
+# App_wk5
